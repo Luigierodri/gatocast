@@ -72,5 +72,37 @@
       <itunes:duration>0:07:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>La MATEÍNA NO EXISTE 😱 MATE vs CAFÉ: la pelea DEFINITIVA</title>
+      <description>¿Mate o café? La "mateína" no existe: es cafeína. Y una sesión larga de mate puede sumar casi lo mismo que tres tazas de café. ☕🧉
+El Profesor Gato (team café) y Bastet (team yerba mate) pelean 8 rounds con datos reales: historia, producción, precio, cafeína, adicción y economía.
+
+Versión en video (YouTube): https://youtu.be/nPzf9VaNVzU</description>
+      <itunes:summary>¿Mate o café? La "mateína" no existe: es cafeína. Y una sesión larga de mate puede sumar casi lo mismo que tres tazas de café. ☕🧉
+El Profesor Gato (team café) y Bastet (team yerba mate) pelean 8 rounds con datos reales: historia, producción, precio, cafeína, adicción y economía.
+
+Versión en video (YouTube): https://youtu.be/nPzf9VaNVzU</itunes:summary>
+      <enclosure url="https://luigierodri.github.io/gatocast/ep/mate-vs-cafe.mp3" length="11691026" type="audio/mpeg"/>
+      <guid isPermaLink="false">gatocast-mate-vs-cafe.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 18:00:00 GMT</pubDate>
+      <itunes:duration>0:10:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>¿La NAVIDAD es ROBADA? Del SOL INVICTO a tu AGUINALDO</title>
+      <description>¿La Navidad es robada? En Roma, en el año 354, el MISMO calendario marcaba el 25 de diciembre como "nacimiento del Invicto"… y como el día en que nació Cristo. 🎄☀️🕎
+El Profesor Gato te lleva en un viaje de 5.000 años: Newgrange, Saturnalia, el Sol Invicto, Janucá, el Yule vikingo, los puritanos que PROHIBIERON la Navidad, Dickens, el verdadero origen de Santa Claus, el Inti Raymi del sur, las posadas, la novena, el panetón… y tu aguinaldo.
+
+Versión en video (YouTube): https://youtu.be/BqbplZqN8Cg</description>
+      <itunes:summary>¿La Navidad es robada? En Roma, en el año 354, el MISMO calendario marcaba el 25 de diciembre como "nacimiento del Invicto"… y como el día en que nació Cristo. 🎄☀️🕎
+El Profesor Gato te lleva en un viaje de 5.000 años: Newgrange, Saturnalia, el Sol Invicto, Janucá, el Yule vikingo, los puritanos que PROHIBIERON la Navidad, Dickens, el verdadero origen de Santa Claus, el Inti Raymi del sur, las posadas, la novena, el panetón… y tu aguinaldo.
+
+Versión en video (YouTube): https://youtu.be/BqbplZqN8Cg</itunes:summary>
+      <enclosure url="https://luigierodri.github.io/gatocast/ep/navidad.mp3" length="22559090" type="audio/mpeg"/>
+      <guid isPermaLink="false">gatocast-navidad.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:00 GMT</pubDate>
+      <itunes:duration>0:17:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
