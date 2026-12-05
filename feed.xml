@@ -104,5 +104,21 @@ Versión en video (YouTube): https://youtu.be/BqbplZqN8Cg</itunes:summary>
       <itunes:duration>0:17:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿Por qué COLOMBIA prende VELITAS? La noche que ROMA no durmió</title>
+      <description>¿Por qué el 7 de diciembre medio país se sienta en el andén a prender velitas? La respuesta empieza en Roma, la noche del 7 de diciembre de 1854… y en una pelea de casi 600 años. 🕯️🇨🇴
+El Profesor Gato y Bastet te cuentan todo: el dogma de la Inmaculada, franciscanos contra dominicos, Sevilla 1613, por qué una VELA (y la química de Faraday), el primer bombillo eléctrico de Bogotá —que se probó justo un 7 de diciembre—, la Gritería de Nicaragua, la Quema del Diablo en Guatemala, Panamá, Caacupé, Lyon, Quimbaya, Villa de Leyva, los alumbrados de Medellín, cuánta plata mueve la noche… y la parte oscura: la pólvora.
+
+Versión en video (YouTube): https://youtu.be/TI2gCC7sGVs</description>
+      <itunes:summary>¿Por qué el 7 de diciembre medio país se sienta en el andén a prender velitas? La respuesta empieza en Roma, la noche del 7 de diciembre de 1854… y en una pelea de casi 600 años. 🕯️🇨🇴
+El Profesor Gato y Bastet te cuentan todo: el dogma de la Inmaculada, franciscanos contra dominicos, Sevilla 1613, por qué una VELA (y la química de Faraday), el primer bombillo eléctrico de Bogotá —que se probó justo un 7 de diciembre—, la Gritería de Nicaragua, la Quema del Diablo en Guatemala, Panamá, Caacupé, Lyon, Quimbaya, Villa de Leyva, los alumbrados de Medellín, cuánta plata mueve la noche… y la parte oscura: la pólvora.
+
+Versión en video (YouTube): https://youtu.be/TI2gCC7sGVs</itunes:summary>
+      <enclosure url="https://luigierodri.github.io/gatocast/ep/velitas.mp3" length="17451774" type="audio/mpeg"/>
+      <guid isPermaLink="false">gatocast-velitas.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <itunes:duration>0:14:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
