@@ -120,5 +120,21 @@ Versión en video (YouTube): https://youtu.be/TI2gCC7sGVs</itunes:summary>
       <itunes:duration>0:14:11</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿De QUIÉN es la CUMBIA? México, Colombia, Argentina y Perú se la pelean</title>
+      <description>¿De dónde es REALMENTE la cumbia? No nació en México ni en Argentina… y "La Colegiala", la cumbia "colombiana" que conquistó Europa, la escribió un peruano. 🏁🎶
+Antes de que suene en tu posada o en la fiesta de fin de año, el Profesor Gato te cuenta la historia de la cumbia como una carrera de relevos: nace en el río Magdalena (Colombia), Lucho Bermúdez la lleva a los salones, Argentina la aprende en una boda de 1955, Perú le pone guitarra eléctrica, Chile arma su sonora, México la vuelve récord en YouTube con los sonideros y Los Ángeles Azules, y Argentina la convierte en santa con Gilda. ¿Qué país ganó?
+
+Versión en video (YouTube): https://youtu.be/GwHKsazdvEU</description>
+      <itunes:summary>¿De dónde es REALMENTE la cumbia? No nació en México ni en Argentina… y "La Colegiala", la cumbia "colombiana" que conquistó Europa, la escribió un peruano. 🏁🎶
+Antes de que suene en tu posada o en la fiesta de fin de año, el Profesor Gato te cuenta la historia de la cumbia como una carrera de relevos: nace en el río Magdalena (Colombia), Lucho Bermúdez la lleva a los salones, Argentina la aprende en una boda de 1955, Perú le pone guitarra eléctrica, Chile arma su sonora, México la vuelve récord en YouTube con los sonideros y Los Ángeles Azules, y Argentina la convierte en santa con Gilda. ¿Qué país ganó?
+
+Versión en video (YouTube): https://youtu.be/GwHKsazdvEU</itunes:summary>
+      <enclosure url="https://luigierodri.github.io/gatocast/ep/cumbia.mp3" length="12587465" type="audio/mpeg"/>
+      <guid isPermaLink="false">gatocast-cumbia.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <itunes:duration>0:09:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
