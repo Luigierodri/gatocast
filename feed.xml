@@ -136,5 +136,21 @@ Versión en video (YouTube): https://youtu.be/GwHKsazdvEU</itunes:summary>
       <itunes:duration>0:09:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿De QUIÉN es la CENA de NAVIDAD? El pavo es MEXICANO y en Japón cenan KFC</title>
+      <description>El pavo que se come en Estados Unidos en Navidad es mexicano. El panetón que se comen los peruanos es de Milán… y Perú se come más panetón que Italia. Y en Japón, la cena de Navidad es pollo frito. 🦃🎄🍗
+El Profesor Gato y Bastet le revisan el pasaporte a tu cena de Navidad: de dónde viene lo que se come el 24 en México, Colombia, Venezuela, República Dominicana, Perú, Argentina, Chile, Estados Unidos, Europa, Japón y Australia.
+
+Versión en video (YouTube): https://youtu.be/qzumYQjWA6U</description>
+      <itunes:summary>El pavo que se come en Estados Unidos en Navidad es mexicano. El panetón que se comen los peruanos es de Milán… y Perú se come más panetón que Italia. Y en Japón, la cena de Navidad es pollo frito. 🦃🎄🍗
+El Profesor Gato y Bastet le revisan el pasaporte a tu cena de Navidad: de dónde viene lo que se come el 24 en México, Colombia, Venezuela, República Dominicana, Perú, Argentina, Chile, Estados Unidos, Europa, Japón y Australia.
+
+Versión en video (YouTube): https://youtu.be/qzumYQjWA6U</itunes:summary>
+      <enclosure url="https://luigierodri.github.io/gatocast/ep/cena-navidad.mp3" length="18808602" type="audio/mpeg"/>
+      <guid isPermaLink="false">gatocast-cena-navidad.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <itunes:duration>0:15:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
